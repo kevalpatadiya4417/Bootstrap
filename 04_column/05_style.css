@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 2px solid black;
+}
+
+.row {
+  border: 2px solid red;
+}
+
+.col-md-2,
+.col-md-4,
+.col-4 {
+  border: 3px double blue;
+  height: 150px;
+  /* background-color: brown; */
+}
+
+.col-2 {
+  border: 2px solid blueviolet;
+  height: 150px;
+}
