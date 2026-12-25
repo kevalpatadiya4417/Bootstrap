@@ -1,0 +1,18 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 2px solid black;
+}
+
+.row {
+  border: 3px solid red;
+}
+
+.col-12 {
+  border: 3px solid burlywood;
+  height: 200px;
+}

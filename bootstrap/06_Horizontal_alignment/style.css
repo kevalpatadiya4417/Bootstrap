@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 2px solid black;
+}
+
+.row {
+  border: 2px solid red;
+}
+
+.col-12 {
+  border: 5px solid green;
+}
+
+.col-2 {
+  border: 3px dashed brown;
+  height: 200px;
+}
