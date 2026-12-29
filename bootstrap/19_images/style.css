@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 2px solid black;
+}
+
+.row {
+  border: 3px dotted red;
+}
+
+.col-4 {
+  border: 3px dashed blue;
+}
