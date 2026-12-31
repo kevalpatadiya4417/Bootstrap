@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Navbar</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <h1 class="text-center mt-5">Prime Navbar</h1>
+
+    <nav
+      class="navbar navbar-expand-lg bg-dark border rounded-3 border-3 mt-3 ms-5 me-5"
+    >
+      <div class="container-fluid fs-5">
+        <a class="navbar-brand" href="#">
+          <img
+            class="bg-dark rounded-3 ms-2 p-1"
+            height="30px"
+            src="./Assets/prime logo.png"
+            alt="logo"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse gap-3" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-3">
+            <li class="nav-item">
+              <a class="nav-link active text-white" aria-current="page" href="#"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active text-white" aria-current="page" href="#"
+                >Free to me</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active text-white" aria-current="page" href="#"
+                >Movies</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active text-white" aria-current="page" href="#"
+                >TV show</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active text-white" aria-current="page" href="#"
+                >Live tv</a
+              >
+            </li>
+            <li>
+              <hr class="dropdown-divider" />
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active text-white" aria-current="page" href="#"
+                >Subscription</a
+              >
+            </li>
+          </ul>
+
+          <form class="d-flex" role="search">
+            <button class="btn btn-outline-light me-3" type="submit">
+              Search
+            </button>
+          </form>
+
+          <li
+            class="nav-item dropdown list-group text-white pe-3 list-decoration-none"
+          >
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Grid
+            </a>
+            <ul class="dropdown-menu">
+              <li>
+                <h3><a class="dropdown-item" href="#">GENRES</a></h3>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">Action and adventure</a>
+              </li>
+              <li><a class="dropdown-item" href="#">Bahasa Melayu</a></li>
+              <li><a class="dropdown-item" href="#">Anime</a></li>
+              <li><a class="dropdown-item" href="#">Comedy</a></li>
+              <li>
+                <hr class="dropdown-divider" />
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">Something else here</a>
+              </li>
+            </ul>
+          </li>
+
+          <li
+            class="nav-item dropdown list-group text-white pe-3 list-decoration-none"
+          >
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              EN
+            </a>
+            <ul class="dropdown-menu me-3">
+              <li><a class="dropdown-item" href="#">Bahasa Indonesia</a></li>
+              <li>
+                <a class="dropdown-item" href="#">Bahasa Melayu</a>
+              </li>
+              <li><a class="dropdown-item" href="#">Dansk</a></li>
+              <li><a class="dropdown-item" href="#">Deutsch</a></li>
+              <li><a class="dropdown-item" href="#">English</a></li>
+              <li>
+                <a class="dropdown-item" href="#">Español </a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">Español Latinoamérica</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">Français</a>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <button class="btn btn-primary">Join Prime</button>
+          </li>
+        </div>
+      </div>
+    </nav>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
