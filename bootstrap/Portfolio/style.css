@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: grey;
+}
+
+.col-md-7,
+.profile-picture {
+  /* border: 1px solid black; */
+  height: 450px;
+  justify-content: center;
+  align-items: center;
+  /* text-align: center; */
+
+  line-height: 1.9;
+}
